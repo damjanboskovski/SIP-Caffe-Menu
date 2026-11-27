@@ -508,6 +508,5 @@
     },
     "serving_board":{
         "cold": "Cold Serving Board"
-    },
-    "SANTA_HIT" : "Good Job! You Hit Santa! No present for you!"
+    }
 }

@@ -26,4 +26,3 @@ describe('SnowComponent', () => {
     expect(component).toBeTruthy();
   });
 });
-
